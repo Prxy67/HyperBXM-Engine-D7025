@@ -1,0 +1,16 @@
+# HyperBXM Engine [D7025-Ultra] Configuration
+# Edit values below and save (no reboot needed; applies on next game launch)
+
+# GPU Frequency (kHz) & Voltage (mV * 100)
+# Stock: 950000 / 75625 | Tested Undervolt: 950000 / 72500
+GPU_FREQ=950000
+GPU_VOLT=72500
+
+# Lock Cortex-A78 Performance Cores to Max Frequency (1 = On, 0 = Off)
+LOCK_A78=1
+
+# Lock DDR DRAM Memory to Max Frequency (1 = On, 0 = Off)
+LOCK_DDR=1
+
+# Boost UFS Storage Read-Ahead during games (1 = On, 0 = Off)
+BOOST_UFS=1
